@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "felagi-81c19",
+          "appId": "1:1064287787074:android:87c5652071212c7fcf35db",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "felagi-81c19",
+          "configurations": {
+            "android": "1:1064287787074:android:87c5652071212c7fcf35db",
+            "ios": "1:1064287787074:ios:f9e5270044b9ec68cf35db",
+            "macos": "1:1064287787074:ios:f9e5270044b9ec68cf35db",
+            "web": "1:1064287787074:web:1b177ad5974b998acf35db",
+            "windows": "1:1064287787074:web:47a6003a77f59f43cf35db"
+          }
+        }
+      }
+    }
+  }
+}
